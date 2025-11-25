@@ -1,0 +1,27 @@
+<table class="table table-striped mt-5">
+    <?php require "controllers/get-job.php"; ?>
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Nom</th>
+            <th>Email</th>
+            <th>Jobs</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <?= $user["id"] ?>
+            </td>
+            <td>
+                <?= $user["username"] ?>
+            </td>
+            <td>
+                <?= $user["email"] ?>
+            </td>
+            <td>
+                <?= $user["name"] ?>
+            </td>
+        </tr>
+    </tbody>
+</table>
